@@ -7,9 +7,10 @@ and prepare for technical interviews.
 
 ## Progress Tracker
 
-| Day | Problem | Difficulty | Topic | Status |
-|-----|---------|------------|-------|--------|
-| 01 | Palindrome Number | Easy | Math | Completed |
+| Day | LeetCode Problem | Difficulty | Topic | Status |
+|---|---|---|---|---|
+| 01 | Palindrome Number (9) | Easy | Math | Completed |
+| 02 | Reverse Integer (7) | Medium | Math | Completed |
 
 ## Language
 - Java
@@ -17,4 +18,5 @@ and prepare for technical interviews.
 ## Platform
 - LeetCode
 
-Goal: One problem every day!
+## Goal 🎯
+One problem every day!
