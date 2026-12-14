@@ -12,6 +12,7 @@ and prepare for technical interviews.
 | 01 | Palindrome Number (9) | Easy | Math | Completed |
 | 02 | Reverse Integer (7) | Medium | Math | Completed |
 | 03 | Plus One (66) | Easy | Array | Completed |
+| 04 | Add Digits (258) | Easy | Array | Completed |
 
 
 ## Language
