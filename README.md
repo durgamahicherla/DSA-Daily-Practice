@@ -13,6 +13,7 @@ and prepare for technical interviews.
 | 02 | Reverse Integer (7) | Medium | Math | Completed |
 | 03 | Plus One (66) | Easy | Array | Completed |
 | 04 | Add Digits (258) | Easy | Array | Completed |
+| 05 | Roman to Integer (13) | Easy | Math | Completed |
 
 
 ## Language
