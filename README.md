@@ -14,6 +14,7 @@ and prepare for technical interviews.
 | 03 | Plus One (66) | Easy | Array | Completed |
 | 04 | Add Digits (258) | Easy | Array | Completed |
 | 05 | Roman to Integer (13) | Easy | Math | Completed |
+| 06 | Excel Sheet Column Number(171) | Easy | Math | Completed |
 
 
 ## Language
