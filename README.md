@@ -16,6 +16,8 @@ and prepare for technical interviews.
 | 05 | Roman to Integer (13) | Easy | Math | Completed |
 | 06 | Excel Sheet Column Number(171) | Easy | Math | Completed |
 | 07 | Find the Difference (389) | Easy | String | Completed |
+| 08 |  Reverse String(344) | Easy | Two Pointers | Completed |
+
 
 
 ## Language
